@@ -16,3 +16,4 @@ One concept I found interesting was the use of AI to detect plant diseases and o
 Overall, this article helped me recognize the growing importance of interdisciplinary collaboration. As technology continues to evolve, engineers must be prepared to apply their skills across diverse fields to solve complex problems that affect humanity.
 
 ## Comment from Classmate
+Sara Herschmann: Really interesting article! I liked how it connected AI to sustainability and real-world agricultural problems.
